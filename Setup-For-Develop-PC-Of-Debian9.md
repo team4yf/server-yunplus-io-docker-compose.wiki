@@ -32,9 +32,12 @@ More detail at [here](https://www.cnblogs.com/OneFri/p/8308340.html).
 #### Support Chinese Input
 
 ```sh
-$ apt-get install fcitx fcitx-tools fcitx-config* fcitx-frontend* fcitx-module* fcitx-ui-* presage
-$ apt-get remove fcitx-module-kimpanel
-$ apt-get install fcitx-googlepinyin 
+$ apt-get install fcitx fcitx-tools \
+   fcitx-config* fcitx-frontend* \
+   fcitx-module* fcitx-ui-* presage -y
+$ apt-get remove fcitx-module-kimpanel -y
+$ apt-get install fcitx-googlepinyin -y
+$ apt autoremove
 ```
 
 #### Install Dev Tools
