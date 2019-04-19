@@ -13,9 +13,9 @@
 
 --- 
 
-#### Set apt source with `163` mirror
+#### 1) Set apt source with `163` mirror
 
-#### Install Gnome Desktop System
+#### 2) Install Gnome Desktop System
 
 Run the command:
 ```sh
@@ -25,11 +25,13 @@ Then run `startx` to enter GNOME desktop system.
 
 More detail at [here](https://www.zhangfangzhou.cn/how-to-enable-gnome-gui-root-login-in-debian9.html).
 
-#### Upgrade the system theme
+#### 4) Upgrade the system theme
 
 More detail at [here](https://www.cnblogs.com/OneFri/p/8308340.html).
 
-#### Support Chinese Input
+#### 5) Support Chinese Input
+
+More detail at [here](https://www.fcitx-im.org/wiki/Configure_(Debian))
 
 ```sh
 $ apt-get install fcitx fcitx-tools \
@@ -40,7 +42,7 @@ $ apt-get install fcitx-googlepinyin -y
 $ apt autoremove
 ```
 
-#### Install Dev Tools
+#### 6) Install Dev Tools
 
 - chrome
  
