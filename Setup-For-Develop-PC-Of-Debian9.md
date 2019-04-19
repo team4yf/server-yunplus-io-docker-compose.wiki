@@ -7,6 +7,7 @@
 - Upgrade the system theme
 - Support Chinese Input
 - Install Dev Tools
+  - sudo
   - chrome
   - vscode
   - git & lsof
@@ -45,6 +46,14 @@
 
 #### 6) Install Dev Tools
 
+  - sudo
+  
+    ```sh
+    $ apt install sudo && chmod u+w /etc/sudoers 
+    $ vi(m) /etc/sudoers # add xxx ALL=(ALL) ALL for your account
+    $ chmod u-w /etc/sudoers
+    ```
+
   - chrome
  
     0. Download the `chrome` setup deb from [here](https://www.google.cn/chrome/)
@@ -60,4 +69,19 @@
     ```sh
     $ cd ~/Downloads && dpkg -i code_*
     ```
+  - nvm & node & docker
+  
+    issues: use default user to run `docker ps` occure the error:
+    ```bash
+    Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.39/containers/json: dial unix /var/run/docker.sock: connect: permission denied
+    ```
 
+    we should add the $USER to the docker group.
+
+    ```sh
+    sudo groupadd docker     #添加docker用户组
+    sudo gpasswd -a $USER docker     #将登陆用户加入到docker用户组中
+    newgrp docker     #更新用户组
+    docker ps    #测试docker命令是否可以使用sudo正常使用
+    ```
+    More detail at [https://www.cnblogs.com/informatics/p/8276172.html](https://www.cnblogs.com/informatics/p/8276172.html)
