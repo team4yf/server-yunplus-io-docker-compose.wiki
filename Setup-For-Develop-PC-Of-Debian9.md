@@ -17,6 +17,25 @@
 
 #### Install Gnome Desktop System
 
+Run the command:
+```sh
+$ apt-get install x-window-system-core gnome task-gnome-desktop -y
+```
+Then run `startx` to enter GNOME desktop system.
+
+More detail at [here](https://www.zhangfangzhou.cn/how-to-enable-gnome-gui-root-login-in-debian9.html).
+
+#### Upgrade the system theme
+
+More detail at [here](https://www.cnblogs.com/OneFri/p/8308340.html).
+
+#### Support Chinese Input
+
+```sh
+$ apt-get install fcitx fcitx-tools fcitx-config* fcitx-frontend* fcitx-module* fcitx-ui-* presage
+$ apt-get remove fcitx-module-kimpanel
+$ apt-get install fcitx-googlepinyin 
+```
 
 #### Install Dev Tools
 
