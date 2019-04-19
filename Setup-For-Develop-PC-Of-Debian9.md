@@ -8,6 +8,7 @@
 - Support Chinese Input
 - Install Dev Tools
   - chrome
+  - vscode
   - git & lsof
   - nvm & node & docker
 
@@ -52,5 +53,11 @@
     $ apt --fix-broken install && apt install libappindicator3-1
     $ cd ~/Downloads && dpkg -i google-chrome-stable_current_amd64.deb
     ```
+  - vscode
 
+    0. Download the `vscode` setup deb from [https://code.visualstudio.com/](https://code.visualstudio.com/)
+  
+    ```sh
+    $ cd ~/Downloads && dpkg -i code_*
+    ```
 
