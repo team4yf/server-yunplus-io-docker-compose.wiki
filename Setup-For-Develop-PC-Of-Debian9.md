@@ -27,6 +27,13 @@
 
   More detail at [here](https://www.zhangfangzhou.cn/how-to-enable-gnome-gui-root-login-in-debian9.html).
 
+#### 3) Generate ssh key for git server
+
+  ```sh
+  $ ssh-keygen -t rsa -b 4096 -C "yfsoftcom@126.com"
+  $ eval "$(ssh-agent -s)"
+  $ cat ~/.ssh/id_rsa.pub
+  ```
 #### 4) Upgrade the system theme
 
   More detail at [here](https://www.cnblogs.com/OneFri/p/8308340.html).
