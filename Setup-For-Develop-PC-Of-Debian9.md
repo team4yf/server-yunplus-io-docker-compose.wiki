@@ -40,6 +40,9 @@
     deb-src http://mirrors.aliyun.com/debian/ stretch-updates main non-free contrib
     deb http://mirrors.aliyun.com/debian/ stretch-backports main non-free contrib
     deb-src http://mirrors.aliyun.com/debian/ stretch-backports main non-free contrib
+
+
+若要使用https源，则需要执行apt-get install apt-transport-https，再执行apt-get update更新索引。
     
 #### 2) Install Gnome Desktop System
 
